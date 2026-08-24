@@ -1,0 +1,19 @@
+Position: Senior Full-Stack Engineer (Python & React)
+Location: Remote / Hybrid
+Company: Nexus Scale Technologies
+
+About the Role:
+We are looking for a Senior Full-Stack Engineer to architect, build, and scale our high-throughput enterprise SaaS platform. You will build modular backend services in Python (FastAPI/Django) and modern, responsive frontend interfaces with React and TypeScript.
+
+Key Responsibilities:
+- Design, develop, and maintain robust RESTful & GraphQL APIs using Python (FastAPI/PostgreSQL).
+- Build state-of-the-art web dashboards in React, TypeScript, and modern styling libraries.
+- Optimize database queries, indexing, and connection pools in PostgreSQL and Redis.
+- Package and deploy containerized services using Docker and CI/CD pipelines.
+
+Requirements:
+- 5+ years of software engineering experience.
+- Strong proficiency in Python, FastAPI or Django.
+- Advanced proficiency in React, TypeScript, and state management.
+- Hands-on expertise with PostgreSQL schema design.
+- Solid understanding of Docker containerization and Git.

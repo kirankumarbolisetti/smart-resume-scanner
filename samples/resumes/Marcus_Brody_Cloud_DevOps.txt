@@ -1,0 +1,20 @@
+MARCUS BRODY
+Seattle, WA | m.brody.ops@example.com | +1 (206) 555-0329 | github.com/mbrody-infra
+
+SUMMARY
+Cloud Infrastructure & DevOps Engineer with 7 years of experience in AWS, Kubernetes, Terraform, and high-availability architecture design.
+
+SKILLS
+- Cloud & Containers: AWS (EKS, EC2, RDS, VPC), Docker, Kubernetes, Helm
+- IaC & Automation: Terraform, Ansible, Python, Bash Scripting
+- CI/CD & Tooling: GitLab CI, GitHub Actions, Jenkins, Git
+- Monitoring: Prometheus, Grafana, ELK Stack
+
+EXPERIENCE
+Lead DevOps Engineer | Vortex Media Cloud | May 2020 – Present
+- Architected multi-region AWS EKS clusters hosting 120+ microservices.
+- Automated complete AWS infrastructure provisioning via Terraform.
+- Implemented robust monitoring and alerting with Prometheus and Grafana.
+
+EDUCATION
+B.S. in Information Systems | University of Washington | 2013 – 2017

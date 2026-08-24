@@ -1,0 +1,25 @@
+DR. SOPHIA VANCE
+Boston, MA | sophia.vance.ai@example.com | +1 (617) 555-0841 | github.com/sophiavance-ml
+
+PROFESSIONAL SUMMARY
+Lead AI & NLP Research Engineer with 5+ years of specialized experience in Generative AI, PyTorch, Transformer models, and high-throughput model deployment.
+
+TECHNICAL EXPERTISE
+- ML & AI: PyTorch, TensorFlow, Hugging Face, LLMs, NLP, RAG, LangChain, LlamaIndex
+- Languages: Python, C++, SQL, R
+- Deployment & Infra: FastAPI, Docker, Kubernetes, Triton Inference Server, GCP
+- Vector DBs: Pinecone, Milvus, Qdrant, ChromaDB
+
+PROFESSIONAL EXPERIENCE
+Lead AI Research Scientist | NeuralMind Systems | Jan 2022 – Present
+- Spearheaded development of production LLM agents using PyTorch and parameter-efficient fine-tuning (LoRA/QLoRA).
+- Deployed real-time inference microservices with FastAPI and Docker.
+- Reduced model inference latency by 60% through 4-bit/8-bit quantization and tensor parallelism.
+
+Machine Learning Engineer | OmniVision Analytics | Aug 2019 – Dec 2021
+- Developed NLP classification models and entity extraction systems with PyTorch.
+- Created data pipelines processing 2TB daily streaming logs.
+
+EDUCATION
+Ph.D. in Computer Science (AI & NLP) | MIT | 2017 – 2021
+B.S. in Mathematics and Computer Science | Stanford University | 2013 – 2017

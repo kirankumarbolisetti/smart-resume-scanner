@@ -1,0 +1,26 @@
+ALEX CHEN
+San Francisco, CA | alex.chen.dev@example.com | +1 (415) 555-0192 | linkedin.com/in/alexchen-fullstack | github.com/alexchen-dev
+
+PROFESSIONAL SUMMARY
+Senior Full-Stack Software Engineer with 6+ years of experience building resilient distributed backend architectures and responsive user interfaces. Proven track record in Python (FastAPI/Django), React, TypeScript, and PostgreSQL.
+
+CORE SKILLS
+- Languages: Python, TypeScript, JavaScript, SQL, HTML5, CSS3
+- Frameworks & Libraries: FastAPI, React, Node.js, Express, TailwindCSS, Redux Toolkit
+- Databases & Caching: PostgreSQL, Redis, MongoDB
+- Cloud & DevOps: Docker, AWS (EC2, S3, RDS), GitHub Actions CI/CD, Linux
+- Architecture: RESTful APIs, GraphQL, Microservices, Event-Driven Architecture
+
+WORK EXPERIENCE
+Senior Software Engineer | Apex Cloud Platforms | Mar 2021 – Present
+- Architected asynchronous microservices in FastAPI serving 15,000 req/sec with p99 latency <45ms.
+- Built interactive analytics dashboards with React and TypeScript.
+- Optimized relational queries in PostgreSQL reducing query execution time by 55%.
+- Implemented Docker containerization and automated end-to-end testing pipelines.
+
+Full-Stack Developer | Starlight Interactive | Jun 2018 – Feb 2021
+- Developed user-facing portals in React and REST API endpoints in Python.
+- Managed database schemas and migrations in PostgreSQL.
+
+EDUCATION
+B.S. in Computer Science | University of California, Berkeley | 2014 – 2018
