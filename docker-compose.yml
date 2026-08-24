@@ -1,0 +1,13 @@
+services:
+  smart-resume-screener:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: smart-resume-screener
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-}
+    restart: unless-stopped

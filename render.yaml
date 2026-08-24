@@ -1,13 +1,11 @@
 services:
-  # Option 1: Unified Full-Stack Web Service (Backend + Built React Frontend)
+  # Docker Deployment on Render (Multi-stage build)
   - type: web
     name: smart-resume-screener
-    runtime: python
-    buildCommand: "npm --prefix frontend install && npm --prefix frontend run build && pip install -r backend/requirements.txt"
-    startCommand: "uvicorn backend.main:app --host 0.0.0.0 --port $PORT"
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
     envVars:
-      - key: PYTHON_VERSION
-        value: 3.11.8
       - key: GEMINI_API_KEY
         sync: false
       - key: OPENAI_API_KEY
